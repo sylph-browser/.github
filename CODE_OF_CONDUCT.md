@@ -59,7 +59,7 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
+reported to the community leaders responsible for enforcement by sending
 a message to the organization owners listed at
 https://github.com/orgs/sylph-browser/people, or through GitHub's
 "Report content" option on the comment, issue or pull request in question.
